@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>새로운 존의 반응형 웹</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="brand-logo">J.LAB</h1>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">메인</a></li>
+                    <li><a href="#about">내 소개</a></li>
+                    <li><a href="#portfolio">작업물</a></li>
+                    <li><a href="#contact">문의</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="메뉴 열기">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="mobile-nav">
+        <ul>
+            <li><a href="#home">메인</a></li>
+            <li><a href="#about">내 소개</a></li>
+            <li><a href="#portfolio">작업물</a></li>
+            <li><a href="#contact">문의</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>IT의 미래를 <br>코딩하는 <span class="highlight">존</span></h2>
+                    <p>탐구와 성장을 즐기는 학생 개발자의 공간입니다.</p>
+                    <a href="#portfolio" class="cta-button">프로젝트 보러가기</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://via.placeholder.com/400x300?text=Your+Awesome+Image" alt="Hero Image">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>📚 About Me</h2>
+                <div class="about-flex">
+                    <div class="about-text">
+                        <p>안녕하세요! IT와 코딩에 푹 빠져 지내는 <span class="accent-text">존(Jon)</span>이라고 합니다. 26살 학생으로서 새로운 기술을 배우고 그것을 실제 프로젝트에 적용하는 것에 큰 즐거움을 느껴요. 복잡한 문제를 해결하는 과정을 좋아하고, 사용자에게 도움이 되는 결과물을 만들어내는 데 보람을 느낀답니다. 늘 배움의 자세로 끊임없이 발전하고 싶어요!</p>
+                        <div class="skills-grid">
+                            <span class="skill-tag">#JavaScript</span>
+                            <span class="skill-tag">#Python</span>
+                            <span class="skill-tag">#React</span>
+                            <span class="skill-tag">#Node.js</span>
+                            <span class="skill-tag">#Frontend</span>
+                            <span class="skill-tag">#Backend</span>
+                        </div>
+                    </div>
+                    <div class="about-img">
+                        <img src="https://via.placeholder.com/300?text=Profile+Pic" alt="Profile Picture">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <h2>💡 My Projects</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div class="card-thumbnail"></div>
+                        <h3>반응형 웹 포트폴리오</h3>
+                        <p>HTML, CSS, JS를 활용한 개인 반응형 웹 포트폴리오 사이트입니다.</p>
+                        <a href="#" class="view-project">자세히 보기 &gt;</a>
+                    </div>
+                    <div class="project-card">
+                        <div class="card-thumbnail"></div>
+                        <h3>데이터 시각화 도구</h3>
+                        <p>대량의 데이터를 쉽게 이해할 수 있도록 시각화한 프로젝트입니다.</p>
+                        <a href="#" class="view-project">자세히 보기 &gt;</a>
+                    </div>
+                    <div class="project-card">
+                        <div class="card-thumbnail"></div>
+                        <h3>모바일 게임 앱</h3>
+                        <p>간단한 로직으로 즐길 수 있는 모바일 게임 앱 개발 프로젝트.</p>
+                        <a href="#" class="view-project">자세히 보기 &gt;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>📮 Contact Me</h2>
+                <p>궁금한 점이 있다면 편하게 메시지를 보내주세요!</p>
+                <form class="contact-form">
+                    <input type="text" placeholder="이름" required>
+                    <input type="email" placeholder="이메일 주소" required>
+                    <textarea placeholder="메시지를 입력하세요" rows="6"></textarea>
+                    <button type="submit" class="submit-button">보내기</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 J.LAB. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Github</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.querySelector('.mobile-nav').classList.toggle('active');
+        });
+
+        // 모바일 메뉴 클릭 시 메뉴 닫기
+        document.querySelectorAll('.mobile-nav a').forEach(item => {
+            item.addEventListener('click', () => {
+                document.querySelector('.menu-toggle').classList.remove('active');
+                document.querySelector('.mobile-nav').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
